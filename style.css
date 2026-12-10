@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    background-color: ivory;
+}
+#main{
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+#main #image{
+    width: 40%;
+    height: 100%;
+    background-image: url('cars3.jpg');
+    background-size: cover;
+    background-position: center;
+}
+#main #content{
+    width: 60%;
+    height: 100%;
+    position: relative;
+}
+#content #insights{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    /* background-color: #17b6bb;    */
+    width: 710px;
+}
+#insights h1{
+    font-size: 55px;
+    color: #e5232d;
+    text-transform: uppercase;
+    
+}
+#insights p{
+    font-size: 20px;
+    color: #000;
+}
+
+#insights button{
+    padding: 10px;
+    margin-top: 30px;
+    font-size: 15px;
+    width: 160px;
+    height: 50px;
+    color: #b71f1f;
+    background-color: transparent;
+    border: 3px solid #b71f1f;
+    cursor: pointer;
+    border-radius: 50px; 
+}
